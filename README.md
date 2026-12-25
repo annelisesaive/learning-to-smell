@@ -12,9 +12,11 @@ This is a synthetic experiment. The coordinates and response curves are illustra
 
 ## Choosing a test
 
-There are 15 ways to pair six odors and 210 ways to give different schedules to two groups. Before the search, I specified a direction for each group. P should be easier for A and Q easier for B. I scored each design by its smallest predicted advantage across both groups and three assumed learning strengths (0.6, 1.0 and 1.4).
+There are 15 ways to pair the six odors into three comparisons. Choosing two different schedules gives **105 distinct designs**. Each design can be assigned to groups A and B in two ways, giving 210 ordered assignments.
 
-In this model, 32 of 210 designs give the specified ordering at all three strengths. The best design keeps a margin of at least 7.4 percentage points across those settings. Here is its prediction at strength 1.0.
+I evaluated both orders because I specified the direction of the effect before the search. P should be easier for A and Q easier for B. I scored each assignment by its smallest predicted advantage across both groups and three assumed learning strengths (0.6, 1.0 and 1.4).
+
+In this model, 32 of 210 ordered assignments give the specified ordering at all three strengths. The best design keeps a margin of at least 7.4 percentage points across those settings. Here is its prediction at strength 1.0.
 
 | Group | Practice comparisons | P correct | Q correct |
 |:--|:--|--:|--:|
